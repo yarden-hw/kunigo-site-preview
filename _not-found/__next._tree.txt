@@ -1,3 +1,3 @@
-:HL["/kunigo-site-preview/_next/static/chunks/0vkypf-o~sn.s.css","style"]
+:HL["/kunigo-site-preview/_next/static/chunks/0w4t_qvyq-y3f.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Jost:wght@400;500;600;700&family=Schibsted+Grotesk:wght@500;600;700;800;900&display=swap","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"lj8PjWL0e3jzpi2KfPhid"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"EBaqF8_Dwh_qoWTy8eBXa"}
