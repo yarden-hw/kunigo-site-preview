@@ -13,3 +13,6 @@ html body,html body *:not(svg):not(svg *){font-family:"Nohemi",Arial,system-ui,s
 
 /* Hero text: white throughout, including accent word and eyebrow. */
 .vhero .kicker,.vhero .vh1,.vhero .vh1 em{color:#fff}
+
+/* Squarer primary and secondary CTA buttons across the preview. */
+.btn{border-radius:6px}
