@@ -10,3 +10,6 @@ html body,html body *:not(svg):not(svg *){font-family:"Nohemi",Arial,system-ui,s
 
 /* Compact only the three impact numbers; retain original label typography. */
 .roipanel .stat-num{font-size:clamp(2.35rem,3.7vw,3.2rem);line-height:1.05}
+
+/* Hero text: white throughout, including accent word and eyebrow. */
+.vhero .kicker,.vhero .vh1,.vhero .vh1 em{color:#fff}
