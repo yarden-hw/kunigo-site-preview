@@ -12,7 +12,7 @@ html body,html body *:not(svg):not(svg *){font-family:"Nohemi",Arial,system-ui,s
 .roipanel .stat-num{font-size:clamp(2.35rem,3.7vw,3.2rem);line-height:1.05}
 
 /* Hero text: white throughout, including accent word and eyebrow. */
-.vhero .kicker{color:#C5A071}.vhero .vh1,.vhero .vh1 em{color:#fff}
+.vhero .kicker,.vhero .vh1,.vhero .vh1 em,.vhero .vsub{color:#C5A071}
 
 /* Squarer primary and secondary CTA buttons across the preview. */
 .btn{border-radius:6px}
