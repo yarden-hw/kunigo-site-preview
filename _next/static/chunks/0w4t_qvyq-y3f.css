@@ -74,3 +74,6 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 /* Consistent optical vertical alignment for desktop and mobile wordmark. */
 .nav .mark .word{transform:translateY(2px)}
 @media(max-width:760px){.nav .mark .word{transform:translateY(2px)!important}html.k-nav-compact .nav .mark .word{transform:translate(-18px,2px)!important}}
+
+/* Slightly lighter hero headline on mobile only. */
+@media(max-width:760px){.vhero .vh1{font-weight:700!important}}
