@@ -47,3 +47,15 @@ html.k-nav-compact .nav .mark .word{max-width:0;opacity:0;transform:translateX(-
 }
 @media(min-width:761px){.nav .k-menu-toggle,.nav .k-mobile-menu{display:none!important}}
 @media(prefers-reduced-motion:reduce){.nav .mark .word,.nav .k-menu-toggle span{transition:none!important}}
+
+
+/* Refined mobile menu over video: subtle glass outline, compact tap target. */
+@media(max-width:760px){
+.nav .k-menu-toggle{width:44px!important;height:44px!important;min-width:44px!important;border:1px solid rgba(255,255,255,.58)!important;border-radius:6px!important;background:rgba(18,24,27,.18)!important;color:#fff!important;box-shadow:none!important;backdrop-filter:blur(5px);gap:5px!important}
+.nav .k-menu-toggle span{width:21px!important;height:1.7px!important}
+html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.18)!important;background:#fff!important;color:#152636!important;backdrop-filter:none}
+.nav.k-menu-open .k-menu-toggle{background:rgba(18,24,27,.55)!important;color:#fff!important}
+html.k-nav-compact .nav.k-menu-open .k-menu-toggle{background:#152636!important;color:#fff!important}
+.nav.k-menu-open .k-menu-toggle span:nth-child(1){transform:translateY(6.7px) rotate(45deg)!important}
+.nav.k-menu-open .k-menu-toggle span:nth-child(3){transform:translateY(-6.7px) rotate(-45deg)!important}
+}
