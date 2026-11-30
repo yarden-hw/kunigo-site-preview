@@ -34,7 +34,7 @@ html body,html body *:not(svg):not(svg *){font-family:"Nohemi",Arial,system-ui,s
 .nav .mark{min-width:0;flex-shrink:0;gap:10px}
 .nav .mark .word{display:inline-block!important;max-width:140px;overflow:hidden;white-space:nowrap;opacity:1;transform:translateX(0);font-size:1.4rem!important;transition:max-width 1.15s cubic-bezier(.22,1,.36,1),opacity .8s ease,transform 1.15s cubic-bezier(.22,1,.36,1),margin 1.15s cubic-bezier(.22,1,.36,1)}
 html.k-nav-compact .nav .mark .word{max-width:0;opacity:0;transform:translateX(-18px);margin-left:-10px}
-.nav .k-menu-toggle{width:48px;height:48px;min-width:48px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;margin-left:auto;border:1px solid #ffffff55;border-radius:7px;background:#152636ee;color:#fff;cursor:pointer;position:relative;z-index:2}
+.nav .k-menu-toggle{width:48px;height:48px;min-width:48px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;margin-left:auto;border:1px solid #15263630;border-radius:7px;background:#fff;color:#152636;cursor:pointer;position:relative;z-index:2}
 .nav .k-menu-toggle span{display:block;width:23px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s ease,opacity .2s ease}
 .nav.k-menu-open .k-menu-toggle span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 .nav.k-menu-open .k-menu-toggle span:nth-child(2){opacity:0}
