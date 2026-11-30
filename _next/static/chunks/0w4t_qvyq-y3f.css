@@ -83,3 +83,6 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 
 /* Experimental true 200 weight on mobile hero; DM Sans supports 100-1000 unlike loaded Nohemi weights. */
 @media(max-width:760px){.vhero .vh1{font-family:'Nohemi',sans-serif!important;font-weight:400!important}}
+
+/* Match footer wordmark alignment to header on all screen sizes. */
+footer .fbar .mark .word{transform:translateY(2px)!important}
