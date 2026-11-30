@@ -77,3 +77,6 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 
 /* Slightly lighter hero headline on mobile only. */
 @media(max-width:760px){.vhero .vh1{font-weight:700!important}}
+
+/* Refine mobile hero heading: lighter stroke and softer shadow. */
+@media(max-width:760px){.vhero .vh1{font-weight:600!important;text-shadow:0 2px 12px rgba(0,0,0,.48),0 1px 2px rgba(0,0,0,.55)!important}}
