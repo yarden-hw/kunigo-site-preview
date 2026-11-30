@@ -68,3 +68,5 @@ html.k-nav-compact .nav.k-menu-open .k-menu-toggle{background:#152636!important;
 html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important;background:rgba(255,255,255,.82)!important}
 .nav.k-menu-open .k-menu-toggle{background:rgba(18,24,27,.32)!important}
 }
+/* Optical alignment: center the mobile wordmark with the K mark. */
+@media(max-width:760px){.nav .mark .word{transform:translateY(4px)!important}html.k-nav-compact .nav .mark .word{transform:translate(-18px,4px)!important}}
