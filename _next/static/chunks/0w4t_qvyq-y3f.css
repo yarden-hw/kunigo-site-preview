@@ -86,3 +86,7 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 
 /* Match footer wordmark alignment to header on all screen sizes. */
 footer .fbar .mark .word{transform:translateY(2px)!important}
+
+/* Match mobile scroll-to-symbol animation on desktop. */
+@media(min-width:761px){.nav .mark .word{display:inline-block;max-width:160px;overflow:hidden;white-space:nowrap;opacity:1;transform:translateY(2px);transition:max-width 1.15s cubic-bezier(.22,1,.36,1),opacity .8s ease,transform 1.15s cubic-bezier(.22,1,.36,1),margin 1.15s cubic-bezier(.22,1,.36,1)}html.k-nav-compact .nav .mark .word{max-width:0;opacity:0;transform:translate(-18px,2px);margin-left:-10px}}
+@media(prefers-reduced-motion:reduce){.nav .mark .word{transition:none!important}}
