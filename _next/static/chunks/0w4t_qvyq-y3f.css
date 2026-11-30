@@ -70,3 +70,7 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 }
 /* Optical alignment: center the mobile wordmark with the K mark. */
 @media(max-width:760px){.nav .mark .word{transform:translateY(4px)!important}html.k-nav-compact .nav .mark .word{transform:translate(-18px,4px)!important}}
+
+/* Consistent optical vertical alignment for desktop and mobile wordmark. */
+.nav .mark .word{transform:translateY(2px)}
+@media(max-width:760px){.nav .mark .word{transform:translateY(2px)!important}html.k-nav-compact .nav .mark .word{transform:translate(-18px,2px)!important}}
