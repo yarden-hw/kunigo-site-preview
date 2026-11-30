@@ -80,3 +80,6 @@ html.k-nav-compact .nav .k-menu-toggle{border-color:rgba(21,38,54,.13)!important
 
 /* Refine mobile hero heading: lighter stroke and softer shadow. */
 @media(max-width:760px){.vhero .vh1{font-weight:600!important;text-shadow:0 2px 12px rgba(0,0,0,.48),0 1px 2px rgba(0,0,0,.55)!important}}
+
+/* Experimental true 200 weight on mobile hero; DM Sans supports 100-1000 unlike loaded Nohemi weights. */
+@media(max-width:760px){.vhero .vh1{font-family:'DM Sans',sans-serif!important;font-weight:200!important}}
